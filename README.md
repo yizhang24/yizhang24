@@ -1,4 +1,12 @@
-## Hi there 👋
+Hi 👋, I'm Xuanyi, a Computer Engineering student at UMass Amherst interested in software for robotics. Currently I'm in my junior year and projected to graduate Spring 2028.
+
+This summer I interned at Johnson & Johnson MedTech where I worked on real-time software for the upcoming OTTAVA Robotic Surgical System. It's pretty cool,  [check it out here](https://www.jnjmedtech.com/en-US/products/robotics/ottava-robotic-surgical-system/overview/). My work revolved around the surgeon console, and was mostly done in C++.
+
+Previously I also worked at the [Paros Center for Atmospheric Research](https://www.umass.edu/paros-atmospheric-center/) as a part-time undergraduate researcher. 
+
+Before that, I was the [robot software](https://www.chiefdelphi.com/t/citrus-circuits-2024-code-cad-and-strategy-release/466792) lead for [FRC Team 1678](https://www.thebluealliance.com/team/1678/2024).
+
+Have a great day! 🙂
 
 <!--
 **yizhang24/yizhang24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
