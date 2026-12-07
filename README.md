@@ -4,6 +4,6 @@ In 2026 I was an intern at Johnson & Johnson MedTech where I worked on real-time
 
 Previously I worked [Paros Center for Atmospheric Research](https://www.umass.edu/paros-atmospheric-center/) as a part-time undergraduate researcher. 
 
-Before that, I was the [robot software](https://www.chiefdelphi.com/t/citrus-circuits-2024-code-cad-and-strategy-release/466792) lead for [FRC Team 1678](https://www.thebluealliance.com/team/1678/2024).
+Before that, I led [robot software](https://www.chiefdelphi.com/t/citrus-circuits-2024-code-cad-and-strategy-release/466792) for [FRC Team 1678](https://www.thebluealliance.com/team/1678/2024).
 
 Have a great day! 🙂
