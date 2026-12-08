@@ -1,4 +1,4 @@
-Hi 👋, I'm Xuanyi, a Computer Engineering student at UMass Amherst. Currently I'm in my junior year and projected to graduate Spring 2028.
+Hi 👋, I'm Xuanyi, a Computer Engineering student at UMass Amherst, graduating in Spring 2028.
 
 In 2026 I was an intern at Johnson & Johnson MedTech on the Real-Time Software team for [OTTAVA](https://www.jnjmedtech.com/en-US/products/robotics/ottava-robotic-surgical-system/overview/). 
 
